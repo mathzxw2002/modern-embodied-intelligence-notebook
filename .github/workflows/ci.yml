@@ -1,0 +1,18 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install PyYAML pytest
+      - run: python scripts/validate_research_registry.py
+      - run: python -m json.tool notebooks/part1-foundations/01-embodied-intelligence-system.ipynb > /dev/null
+      - run: python -m pytest -q

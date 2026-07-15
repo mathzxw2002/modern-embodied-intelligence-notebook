@@ -1,0 +1,25 @@
+papers:
+  - arxiv_id: "2510.12403"
+    title: "Robot Learning: A Tutorial"
+    topics: [robot-learning, tutorial]
+    importance: core
+    status: completed
+    curriculum: [part1-foundations]
+    url: "https://arxiv.org/abs/2510.12403"
+    last_checked: "2026-07-15"
+  - arxiv_id: "2511.00062"
+    title: "World Simulation with Video Foundation Models for Physical AI"
+    topics: [world-models, video, physical-ai]
+    importance: core
+    status: completed
+    curriculum: [part4-vla-world-models]
+    url: "https://arxiv.org/abs/2511.00062"
+    last_checked: "2026-07-15"
+  - arxiv_id: "2604.15483"
+    title: "pi0.7: a Steerable Generalist Robotic Foundation Model"
+    topics: [vla, robot-foundation-models]
+    importance: core
+    status: completed
+    curriculum: [part4-vla-world-models]
+    url: "https://arxiv.org/abs/2604.15483"
+    last_checked: "2026-07-15"

@@ -1,0 +1,6 @@
+repositories:
+  - name: modern-llm-notebook
+    url: "https://github.com/walkinglabs/modern-llm-notebook"
+    role: structural-reference
+    ref: main
+    last_checked: "2026-07-15"
